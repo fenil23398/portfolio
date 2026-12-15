@@ -26,7 +26,7 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.url),
-  title: "Fenil Shah, frontend-focused full-stack engineer",
+  title: "Fenil Shah",
   description,
   keywords: [
     "Fenil Shah",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: profile.name }],
   openGraph: {
-    title: "Fenil Shah, frontend-focused full-stack engineer",
+    title: "Fenil Shah",
     description,
     type: "profile",
   },
