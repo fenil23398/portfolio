@@ -27,7 +27,8 @@ export const venture = {
   start: "07/26",
   end: "Present",
   from: "2026-07",
-  href: "https://x.com/play_kaliber",
+  href: "https://www.kaliber.fun/",
+  x: "https://x.com/play_kaliber",
   handle: "@play_kaliber",
   oneLiner: "A peer-to-peer price prediction platform on Base, where the closest calls win.",
   // Only work that exists in the codebase today.

@@ -33,7 +33,8 @@ const kaliberRole: RoleEntry = {
           <span className="kal-kind">{venture.kind}</span>
           <span className="num">{venture.start} – Present</span>
           <span>Ahmedabad, India</span>
-          <Out href={venture.href}>{venture.handle}</Out>
+          <Out href={venture.href}>{bareUrl(venture.href)}</Out>
+          <Out href={venture.x}>{venture.handle}</Out>
         </p>
       </header>
       <p className="kaliber-one">{venture.oneLiner}</p>
